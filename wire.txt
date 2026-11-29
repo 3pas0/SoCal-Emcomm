@@ -11,18 +11,6 @@ UTL
 County: Los Angeles
 Size: 0.1 acres
 
-LAC-430495
-County: Los Angeles
-
-LAC-430509
-County: Los Angeles
-
-LAC-430679
-County: Los Angeles
-
-LAC-430764
-County: Los Angeles
-
 LAC-430941
 County: Los Angeles
 
@@ -36,6 +24,9 @@ NORMA
 County: Los Angeles
 
 LAC-431409
+County: Los Angeles
+
+LAC-432046
 County: Los Angeles
 
 
@@ -52,4 +43,4 @@ Automated earthquake feed coming next.
 
 
 UPDATED:
-2026-11-29 04:43 AM PT
+2026-11-29 12:59 PM PT
