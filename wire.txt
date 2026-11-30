@@ -7,22 +7,6 @@ LOS ANGELES COUNTY EMERGENCY INFORMATION
 FIRE:
 ACTIVE / RECENT WILDFIRES - LOS ANGELES COUNTY
 
-UTL
-County: Los Angeles
-Size: 0.1 acres
-
-LAC-430941
-County: Los Angeles
-
-MOLINO
-County: Los Angeles
-
-LAC-431041
-County: Los Angeles
-
-NORMA
-County: Los Angeles
-
 LAC-431409
 County: Los Angeles
 
@@ -43,4 +27,4 @@ Automated earthquake feed coming next.
 
 
 UPDATED:
-2026-11-29 12:59 PM PT
+2026-11-29 06:26 PM PT
