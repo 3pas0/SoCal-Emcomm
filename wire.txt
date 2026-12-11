@@ -7,30 +7,6 @@ LOS ANGELES COUNTY EMERGENCY INFORMATION
 FIRE:
 ACTIVE / RECENT WILDFIRES - LOS ANGELES COUNTY
 
-LAC-445779
-County: Los Angeles
-
-LAC-445808
-County: Los Angeles
-
-ALLEN
-County: Los Angeles
-
-LAC-446332
-County: Los Angeles
-
-BIKE
-County: Los Angeles
-
-LINCOLN
-County: Los Angeles
-
-LAC-446714
-County: Los Angeles
-
-LAC-446742
-County: Los Angeles
-
 LAC-446903
 County: Los Angeles
 
@@ -38,6 +14,27 @@ LAC-446983
 County: Los Angeles
 
 LAC-447048
+County: Los Angeles
+
+LAC-447298
+County: Los Angeles
+
+LAC-447315
+County: Los Angeles
+
+LAC-447396
+County: Los Angeles
+
+CLARK
+County: Los Angeles
+
+LAC-447544
+County: Los Angeles
+
+LAC-447686
+County: Los Angeles
+
+LAC-448247
 County: Los Angeles
 
 
@@ -54,4 +51,4 @@ Automated earthquake feed coming next.
 
 
 UPDATED:
-2026-12-10 10:59 AM PT
+2026-12-11 01:35 AM PT
