@@ -7,9 +7,6 @@ LOS ANGELES COUNTY EMERGENCY INFORMATION
 FIRE:
 ACTIVE / RECENT WILDFIRES - LOS ANGELES COUNTY
 
-LAC-472140
-County: Los Angeles
-
 LAC-472195
 County: Los Angeles
 
@@ -33,4 +30,4 @@ Automated earthquake feed coming next.
 
 
 UPDATED:
-2026-12-28 07:26 PM PT
+2026-12-29 03:23 AM PT
