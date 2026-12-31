@@ -10,6 +10,9 @@ ACTIVE / RECENT WILDFIRES - LOS ANGELES COUNTY
 LAC-475138
 County: Los Angeles
 
+LAC-475711
+County: Los Angeles
+
 
 SOURCE:
 NIFC WFIGS Incident Locations - Last 24 Hours
@@ -24,4 +27,4 @@ Automated earthquake feed coming next.
 
 
 UPDATED:
-2026-12-30 12:56 PM PT
+2026-12-30 05:26 PM PT
